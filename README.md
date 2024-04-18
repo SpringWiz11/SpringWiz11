@@ -1,12 +1,8 @@
-# INFINITE-BINARYLOOP
+# SpringWiz11
 
 **`Software Craftsman (Data Scientist/ Developer/ Photographer)`**
 
-I am an undergrad student studying Computer Science and Engineering (CSE) from Indian Institute of Information Technology, Kerala (IIIT-Kottayam). I have deep passion towards data and aspire to be a data scientist. 
-
-I am currently working on Full stack projects which includes advanced Machine Learning, CNN, ANN and mysql.
-
-I have deep working knowledge of modern Full-Stack development and Data Science.
+I am an undergrad student studying Computer Science and Engineering (CSE) from Indian Institute of Information Technology, Kerala (IIIT-Kottayam). I have deep passion towards data and aspire to be a Deep Learning Engineer with focus on Geometric Deep Learning. 
 
 All coding projects are built from the ground up, from detailed planning and designed engineering all the way to solve real-life problems with modern computation.
 
