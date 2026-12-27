@@ -2,7 +2,7 @@
 
 I explore how mathematical structure can make learning systems more reliable, from spectral operators on graphs and continuous-time models to decentralized optimization and certified computation.
 
-ML Researcher at [WorkiFi (TIFIN)](https://workifi.com) · Bengaluru, India · IIIT Kottayam
+ML Researcher at [Axis Asset Management Company](https://www.axismf.com/) · Bengaluru, India · IIIT Kottayam
 
 [Academic homepage](https://springwiz11.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=XbS3crgAAAAJ) · [LinkedIn](https://www.linkedin.com/in/kishan-gurumurthy/) · [Email](mailto:kishangurumurthy@gmail.com)
 
