@@ -1,137 +1,29 @@
-# SpringWiz11
+![Kishan Gurumurthy — Machine Learning Researcher. Geometry, dynamics, and decentralized learning.](assets/research-banner.png)
 
-**`Software Craftsman (Data Scientist/ Developer/ Photographer)`**
+I explore how mathematical structure can make learning systems more reliable, from spectral operators on graphs and continuous-time models to decentralized optimization and certified computation.
 
-I am an undergrad student studying Computer Science and Engineering (CSE) from Indian Institute of Information Technology, Kerala (IIIT-Kottayam). I have deep passion towards data and aspire to be a Deep Learning Engineer with focus on Geometric Deep Learning. 
+ML Researcher at [WorkiFi (TIFIN)](https://workifi.com) · Bengaluru, India · IIIT Kottayam
 
-All coding projects are built from the ground up, from detailed planning and designed engineering all the way to solve real-life problems with modern computation.
+[Academic homepage](https://springwiz11.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=XbS3crgAAAAJ) · [LinkedIn](https://www.linkedin.com/in/kishan-gurumurthy/) · [Email](mailto:kishangurumurthy@gmail.com)
 
-<br>
+---
 
-# Languages
+### Research & open-source work
 
-<img align="left" alt="C" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"/>
+| Work | Research focus |
+| :--- | :--- |
+| **[Fed-GNODEFormer](https://github.com/SpringWiz11/Fed-GNODEFormer)** | Federated spectral graph transformers and neural ODEs for non-IID graphs. [TMLR · 2025](https://openreview.net/forum?id=TR6iUG8i6Z) |
+| **[EventTempEx](https://github.com/SpringWiz11/EventTempEx)** | Interpreting event-anchored temporal expressions using language models and semantic search. FIRE · 2025 |
+| **[Universal Differential Equations (UDEs)](https://openreview.net/forum?id=uWGNexco2M)** | Mechanistic priors and learned dynamics for stable multi-step volatility time series forecasting. TMLR · 2025 |
+| **[Geometric Function Atlas](https://arxiv.org/abs/2609.07969)** | Certified computing for geometric function theory in Python. arXiv · 2026 |
 
-<img align="left" alt="C++" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"/>
+### Research interests
 
-<img align="left" alt="Python" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+- **Geometric & spectral deep learning** — graph representations, spectral filters, homophily and heterophily.
+- **Continuous-time models** — neural ODEs, universal differential equations, and scientific machine learning.
+- **Federated learning** — decentralized optimization with non-IID data and privacy constraints.
+- **Language & certified computation** — event-anchored text, interval enclosures, and exact arithmetic.
 
-<img align="left" alt="Java" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
- 
-<img align="left" alt="Javascript" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-          
-<img align="left" alt="Javascript" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" />
+---
 
-<img align="left" alt="Javascript" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg"/>
-
-<br>
-<br>
-<br>
-<br>
-
-# Tools
-
-<br>
-
-* **Machine Learning**
-
-<br>
-<img align="left" alt="Tensorflow" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" />
-
-<img align="left" alt="Numpy" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" />
-
-<img align="left" alt="pandas" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
-
-<img align="left" alt="Jupyter Notebooks" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg"/>
-
-<br>
-<br>
-<br>
-
-<br/>
-
-#### Development Tools
-<br/>
-
-<img align="left" alt="React Native" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-
-<img align="left" alt="flutter" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />
-
-<img align="left" alt="android" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" />
-          
-<br/>
-<br/>
-<br/>
-
-#### Database
-
-<br/>
-
-<img align="left" alt="mongoDB" width="60px" style="padding-right:10px;"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" />
-
-<img align="left" alt="mysql" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-plain.svg" />
-            
-<img align="left" alt="sqlite" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" />
-
-<br/>
-<br/>
-<br/>
-            
-#### Operating Systems
-
-<br/>
-<br/>
-
-<img align="left" alt="windows" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original-wordmark.svg" />
-            
-<img align="left" alt="Linux" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-
-<br/>
-<br/>
-<br/>
-
-#### Project Management
-
-<br/>
-<br/>
-
-<img align="left" alt="Linux" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original-wordmark.svg"/>
-
-<img align="left" alt="Linux" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain-wordmark.svg"/>
-
-<img align="left" alt="Linux" width="60px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bitbucket/bitbucket-original-wordmark.svg"/>
-
-
-
-
-
-
-
-
-
-
-          
-          
-          
-
-
-
-
-
-
-          
-          
-          
-
-          
-
-
-          
-          
-
-
-
-
-
-
-
+[Explore all publications ↗](https://springwiz11.github.io/publications/) · [Get in touch ↗](mailto:kishangurumurthy@gmail.com)
